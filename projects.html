@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projects by Andy Santana — coursework and personal practice in HTML, CSS, and introductory JavaScript.">
+    <title>Projects | Andy Santana</title>
+
+    <!-- Connect this page to the main stylesheet -->
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- ===== HEADER + NAVIGATION (repeats on every page) ===== -->
+    <header class="site-header">
+        <a class="site-brand" href="index.html">
+            <img class="site-logo" src="images/logo.svg" alt="Andy Santana monogram logo" width="44" height="44">
+            <span class="site-name">Andy Santana</span>
+        </a>
+        <nav aria-label="Main navigation">
+            <ul class="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html" aria-current="page">Projects</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main id="main-content">
+
+        <h1>Projects</h1>
+        <p class="section-note">
+            Work from my coursework and personal practice. Statuses are noted on each card &mdash;
+            the illustrations below will be replaced with real screenshots as each project is finished.
+        </p>
+
+        <div class="project-grid">
+
+            <article class="project-card">
+                <img src="images/project-portfolio.svg" alt="Illustration of a browser window with a heading, text lines, and a button">
+                <h2>This Portfolio Website</h2>
+                <p class="project-status">In progress</p>
+                <p>
+                    The site you're viewing: a five-page responsive portfolio planned through
+                    wireframes and content briefs before a single line of code, then built by hand.
+                </p>
+                <p class="project-meta"><strong>Tools:</strong> HTML, CSS</p>
+                <p class="project-meta"><strong>What I'm learning:</strong> project structure, linking
+                    pages and stylesheets, flexbox and grid layout, and building accessibility in from
+                    the start.</p>
+            </article>
+
+            <article class="project-card">
+                <img src="images/project-todo.svg" alt="Illustration of a checklist with one task checked off">
+                <h2>Interactive To-Do List</h2>
+                <p class="project-status">Planned</p>
+                <p>
+                    A small front-end app for adding, checking off, and clearing tasks &mdash; my first
+                    hands-on JavaScript project, coming in the final milestone.
+                </p>
+                <p class="project-meta"><strong>Tools:</strong> HTML, CSS, JavaScript</p>
+                <p class="project-meta"><strong>What I'll practice:</strong> DOM basics and responding
+                    to user input.</p>
+            </article>
+
+            <article class="project-card">
+                <img src="images/project-table.svg" alt="Illustration of a data table with a header row and one highlighted cell">
+                <h2>Styled Data Table Page</h2>
+                <p class="project-status">In progress</p>
+                <p>
+                    An accessible page adapted from my coursework on semantic HTML and tables &mdash;
+                    proper headers, merged cells, and clean styling.
+                </p>
+                <p class="project-meta"><strong>Tools:</strong> HTML, CSS</p>
+                <p class="project-meta"><strong>What I'm learning:</strong> table semantics and making
+                    dense information easy to read.</p>
+            </article>
+
+            <article class="project-card">
+                <img src="images/project-landing.svg" alt="Illustration of a desktop monitor and phone showing the same page layout">
+                <h2>Responsive Landing Page</h2>
+                <p class="project-status">Planned</p>
+                <p>
+                    A single-page layout practicing flexbox, images, and mobile-first design.
+                </p>
+                <p class="project-meta"><strong>Tools:</strong> HTML, CSS</p>
+                <p class="project-meta"><strong>What I'll practice:</strong> media queries and handling
+                    images across screen sizes.</p>
+            </article>
+
+        </div>
+
+    </main>
+
+    <!-- ===== FOOTER (repeats on every page) ===== -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Andy Santana</p>
+        <p class="footer-links">
+            <a href="about.html">About</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </p>
+    </footer>
+
+</body>
+</html>

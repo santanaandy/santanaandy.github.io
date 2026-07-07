@@ -1,0 +1,422 @@
+/* ===========================================================
+   Andy Santana — Portfolio
+   main.css  |  Final Project Milestone 4
+   Layout uses a combination of Flexbox (header, hero, cards)
+   and CSS Grid (contact page).
+   =========================================================== */
+
+/* Color Palette:
+   Main Color:       #1B3A5B  (deep navy   - header, footer, headings)
+   Accent Color:     #C77D34  (amber       - primary buttons, highlights)
+   Background Color: #F7F8FA  (off-white   - page background)
+   Text Color:       #1F2933  (near-black  - body text)
+   Muted Text:       #5A6B7B  (slate gray  - secondary text)
+*/
+
+/* Font Choices:
+   Heading Font: Georgia, "Times New Roman", serif
+   Body Font:    "Helvetica Neue", Arial, sans-serif
+*/
+
+/* Store the finalized choices as variables so they are easy to reuse */
+:root {
+    --main-color: #1B3A5B;
+    --accent-color: #C77D34;
+    --background-color: #F7F8FA;
+    --text-color: #1F2933;
+    --muted-color: #5A6B7B;
+    --heading-font: Georgia, "Times New Roman", serif;
+    --body-font: "Helvetica Neue", Arial, sans-serif;
+}
+
+/* ---------- Base page styles ---------- */
+body {
+    margin: 0;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: var(--body-font);
+    line-height: 1.6;
+}
+
+/* Headings use the heading font and the main brand color */
+h1, h2, h3 {
+    font-family: var(--heading-font);
+    color: var(--main-color);
+}
+
+/* Images never overflow their container */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Keep the main content from stretching too wide on large screens */
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 24px 20px;
+}
+
+section {
+    margin-bottom: 36px;
+}
+
+/* ---------- Header & navigation ---------- */
+.site-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--main-color);
+    padding: 12px 20px;
+}
+
+.site-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+}
+
+.site-logo {
+    width: 44px;
+    height: 44px;
+    display: block;
+}
+
+.site-name {
+    font-family: var(--heading-font);
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.nav-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-list a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.nav-list a:hover,
+.nav-list a:focus {
+    text-decoration: underline;
+}
+
+/* Highlight the page the visitor is currently on */
+.nav-list a[aria-current="page"] {
+    border-bottom: 3px solid var(--accent-color);
+    padding-bottom: 2px;
+}
+
+/* ---------- Hero / intro (Home) ---------- */
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    flex-wrap: wrap;
+}
+
+.hero-text {
+    flex: 1 1 320px;
+}
+
+.hero-graphic {
+    flex: 0 1 340px;
+    max-width: 360px;
+}
+
+.tagline {
+    color: var(--muted-color);
+    font-size: 1.15rem;
+    margin-top: -6px;
+}
+
+.intro {
+    max-width: 640px;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+    display: inline-block;
+    padding: 10px 18px;
+    margin-right: 10px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-primary {
+    background-color: var(--accent-color);
+    color: #1F2933;
+}
+
+.btn-secondary {
+    background-color: #ffffff;
+    color: var(--main-color);
+    border: 2px solid var(--main-color);
+}
+
+.btn-disabled {
+    background-color: #d4dbe2;
+    color: #4A5866; /* darker than the muted tone so this text still meets 4.5:1 contrast */
+    cursor: not-allowed;
+}
+
+.btn:hover,
+.btn:focus {
+    opacity: 0.9;
+}
+
+/* Submit button inside the contact form */
+button.btn {
+    border: none;
+    font-family: inherit;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 16px;
+}
+
+/* ---------- Project cards ---------- */
+.project-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.project-card {
+    flex: 1 1 300px;      /* two cards per row on desktop (2x2 grid), one per row on phones */
+    max-width: 480px;     /* keeps a lone wrapped card from stretching across the full row */
+    background-color: #ffffff;
+    border: 1px solid #d4dbe2;
+    border-radius: 6px;
+    padding: 16px;
+}
+
+.project-card img {
+    width: 100%;
+    border: 1px solid #e4e9ee;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    background-color: #fdfdfd;
+}
+
+/* Card titles: h2 on the Projects page (direct sections under the page
+   heading), h3 on the Home page (under the "Featured Projects" h2).
+   Both render at the same size for a consistent look. */
+.project-card h2,
+.project-card h3 {
+    margin: 0 0 6px;
+    font-size: 1.2rem;
+}
+
+.project-status {
+    display: inline-block;
+    background-color: var(--accent-color);
+    color: #1F2933;
+    font-size: 0.8rem;
+    font-weight: bold;
+    padding: 2px 10px;
+    border-radius: 12px;
+    margin: 0 0 8px;
+}
+
+.project-meta {
+    color: var(--muted-color);
+    font-size: 0.9rem;
+}
+
+/* ---------- About layout ---------- */
+.about-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 28px;
+    flex-wrap: wrap;
+}
+
+.profile-img {
+    width: 160px;
+    height: 160px;
+    flex-shrink: 0;
+}
+
+.profile-img-lg {
+    width: 200px;
+    height: 200px;
+}
+
+.about-text {
+    flex: 1 1 340px;
+}
+
+/* ---------- Resume timeline ---------- */
+.timeline {
+    list-style: none;
+    margin: 0 0 8px;
+    padding: 0 0 0 26px;
+    border-left: 3px solid var(--main-color);
+}
+
+.timeline li {
+    position: relative;
+    margin-bottom: 24px;
+}
+
+/* Amber dot on the timeline for each entry */
+.timeline li::before {
+    content: "";
+    position: absolute;
+    left: -34px;
+    top: 6px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: var(--accent-color);
+    border: 2px solid var(--main-color);
+}
+
+.timeline h3 {
+    margin: 0 0 2px;
+}
+
+.meta {
+    color: var(--muted-color);
+    font-size: 0.95rem;
+    margin: 0 0 6px;
+}
+
+/* ---------- Contact page (CSS Grid) ---------- */
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1fr 280px;
+    gap: 32px;
+    align-items: start;
+}
+
+.contact-form label {
+    display: block;
+    font-weight: bold;
+    margin: 14px 0 4px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    border: 1px solid #b8c2cd;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 1rem;
+    background-color: #ffffff;
+}
+
+.contact-form textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+.form-note {
+    color: var(--muted-color);
+    font-style: italic;
+    font-size: 0.95rem;
+}
+
+.contact-direct {
+    background-color: #ffffff;
+    border: 1px solid #d4dbe2;
+    border-radius: 6px;
+    padding: 18px;
+}
+
+.contact-direct h2 {
+    margin-top: 0;
+    font-size: 1.15rem;
+}
+
+.contact-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.contact-list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.contact-list img {
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+}
+
+/* ---------- Notes / placeholder text ---------- */
+.section-note {
+    color: var(--muted-color);
+    font-style: italic;
+}
+
+/* Standard link color in the body content */
+main a {
+    color: var(--main-color);
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+    background-color: var(--main-color);
+    color: #ffffff;
+    text-align: center;
+    padding: 18px 20px;
+}
+
+.footer-links a {
+    color: #ffffff;
+    margin: 0 8px;
+}
+
+/* ---------- Accessibility: visible focus + skip link ---------- */
+a:focus {
+    outline: 2px solid var(--accent-color);
+    outline-offset: 2px;
+}
+
+.skip-link {
+    position: absolute;
+    left: -999px;
+}
+
+.skip-link:focus {
+    left: 10px;
+    top: 10px;
+    background: #ffffff;
+    padding: 8px 12px;
+    z-index: 100;
+}
+
+/* ---------- Responsive adjustments for small screens ---------- */
+@media (max-width: 700px) {
+    .site-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .contact-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        gap: 20px;
+    }
+}

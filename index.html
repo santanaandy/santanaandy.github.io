@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Andy Santana — U.S. Air Force veteran and Computing &amp; Informatics student.">
+    <title>Andy Santana | Portfolio</title>
+
+    <!-- Connect this page to the main stylesheet -->
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+    <!-- Skip link helps keyboard and screen-reader users jump past the menu -->
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- ===== HEADER + NAVIGATION (repeats on every page) ===== -->
+    <header class="site-header">
+        <a class="site-brand" href="index.html">
+            <img class="site-logo" src="images/logo.svg" alt="Andy Santana monogram logo" width="44" height="44">
+            <span class="site-name">Andy Santana</span>
+        </a>
+        <nav aria-label="Main navigation">
+            <ul class="nav-list">
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main id="main-content">
+
+        <!-- Hero / introduction -->
+        <section class="hero">
+            <div class="hero-text">
+                <h1>Andy Santana</h1>
+                <p class="tagline">U.S. Air Force Veteran &middot; Computing &amp; Informatics Student</p>
+                <p class="intro">
+                    Welcome to my portfolio. I'm building this site to bring my background,
+                    technical skills, and projects together in one place as I move into a
+                    career in technology and cybersecurity.
+                </p>
+                <p class="hero-buttons">
+                    <a class="btn btn-primary" href="projects.html">View Projects</a>
+                    <a class="btn btn-secondary" href="contact.html">Contact Me</a>
+                </p>
+            </div>
+            <img class="hero-graphic" src="images/hero-graphic.svg"
+                 alt="Illustration of a laptop displaying code brackets" width="360" height="240">
+        </section>
+
+        <!-- Featured projects -->
+        <section class="featured">
+            <h2>Featured Projects</h2>
+            <p class="section-note">A quick preview &mdash; full details for each are on the Projects page.</p>
+            <div class="project-grid">
+                <article class="project-card">
+                    <img src="images/project-portfolio.svg" alt="Illustration of a browser window with a heading, text lines, and a button">
+                    <h3>This Portfolio Website</h3>
+                    <p>The five-page responsive site you're viewing, built by hand with HTML and CSS.</p>
+                </article>
+                <article class="project-card">
+                    <img src="images/project-todo.svg" alt="Illustration of a checklist with one task checked off">
+                    <h3>Interactive To-Do List</h3>
+                    <p>A small front-end JavaScript app for adding, checking off, and clearing tasks.</p>
+                </article>
+                <article class="project-card">
+                    <img src="images/project-table.svg" alt="Illustration of a data table with a header row and one highlighted cell">
+                    <h3>Styled Data Table Page</h3>
+                    <p>An accessible page built from coursework on semantic HTML and tables.</p>
+                </article>
+                <article class="project-card">
+                    <img src="images/project-landing.svg" alt="Illustration of a desktop monitor and phone showing the same page layout">
+                    <h3>Responsive Landing Page</h3>
+                    <p>A single-page layout practicing flexbox, images, and mobile-friendly design.</p>
+                </article>
+            </div>
+            <p><a class="btn btn-secondary" href="projects.html">See project details</a></p>
+        </section>
+
+        <!-- About preview -->
+        <section class="about-preview">
+            <h2>About Me</h2>
+            <div class="about-layout">
+                <img class="profile-img" src="images/profile-placeholder.svg"
+                     alt="Placeholder profile illustration &mdash; a photo will be added in the final version"
+                     width="160" height="160">
+                <div class="about-text">
+                    <p>
+                        Seven years in the U.S. Air Force and a background in healthcare procurement
+                        led me toward computing. The full story is on the About page.
+                    </p>
+                    <p><a class="btn btn-secondary" href="about.html">Read More</a></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Current work -->
+        <section class="current">
+            <h2>Currently Working On</h2>
+            <ul>
+                <li>Finishing this portfolio &mdash; layout and multimedia now, introductory JavaScript features in the final milestone</li>
+                <li>Data Structures &amp; Algorithms coursework in C++</li>
+                <li>Studying networking fundamentals on the path toward CompTIA Network+</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- ===== FOOTER (repeats on every page) ===== -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Andy Santana</p>
+        <p class="footer-links">
+            <a href="about.html">About</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </p>
+    </footer>
+
+</body>
+</html>

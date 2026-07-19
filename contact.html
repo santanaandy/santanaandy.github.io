@@ -35,8 +35,9 @@
 
         <h1>Contact</h1>
         <p class="section-note">
-            Have a question or an opportunity? The form and links below show how this page will work
-            &mdash; the form is front-end only for now and will be wired up in the final milestone.
+            Have a question or an opportunity? The form below is a working front-end demo &mdash;
+            it validates your input and confirms with JavaScript &mdash; and the direct links are
+            the reliable way to reach me.
         </p>
 
         <div class="contact-layout">
@@ -44,16 +45,16 @@
             <!-- Front-end-only form; submissions get connected in the final milestone -->
             <form class="contact-form">
                 <label for="name">Name</label>
-                <input type="text" id="name" name="name" autocomplete="name">
+                <input type="text" id="name" name="name" autocomplete="name" required>
 
                 <label for="email">Email</label>
-                <input type="email" id="email" name="email" autocomplete="email">
+                <input type="email" id="email" name="email" autocomplete="email" required>
 
                 <label for="message">Message</label>
-                <textarea id="message" name="message"></textarea>
+                <textarea id="message" name="message" required></textarea>
 
                 <button type="submit" class="btn btn-primary">Send Message</button>
-                <p class="form-note">This form doesn't send yet &mdash; it will be connected in the final version.</p>
+                <p class="form-note">Front-end demo &mdash; submitting shows a confirmation without sending email.</p>
             </form>
 
             <aside class="contact-direct">
@@ -69,10 +70,10 @@
                     </li>
                     <li>
                         <img src="images/icon-code.svg" alt="" width="36" height="36">
-                        <a href="#">GitHub</a>
+                        <a href="https://github.com/santanaandy">GitHub</a>
                     </li>
                 </ul>
-                <p class="section-note">Direct links will be activated before the final version.</p>
+                <p class="section-note">Email and LinkedIn links will be activated shortly.</p>
             </aside>
 
         </div>
@@ -88,6 +89,9 @@
             <a href="contact.html">Contact</a>
         </p>
     </footer>
+
+    <!-- Introductory JavaScript for the form confirmation -->
+    <script src="script.js"></script>
 
 </body>
 </html>

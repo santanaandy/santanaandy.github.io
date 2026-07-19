@@ -1,8 +1,8 @@
 /* ===========================================================
    Andy Santana — Portfolio
-   main.css  |  Final Project Milestone 4
+   main.css  |  Final Project
    Layout uses a combination of Flexbox (header, hero, cards)
-   and CSS Grid (contact page).
+   and CSS Grid (contact page). Interactivity lives in script.js.
    =========================================================== */
 
 /* Color Palette:
@@ -162,12 +162,6 @@ section {
     background-color: #ffffff;
     color: var(--main-color);
     border: 2px solid var(--main-color);
-}
-
-.btn-disabled {
-    background-color: #d4dbe2;
-    color: #4A5866; /* darker than the muted tone so this text still meets 4.5:1 contrast */
-    cursor: not-allowed;
 }
 
 .btn:hover,
@@ -402,6 +396,86 @@ a:focus {
     background: #ffffff;
     padding: 8px 12px;
     z-index: 100;
+}
+
+/* ---------- To-do list page ---------- */
+.todo-app {
+    max-width: 560px;
+}
+
+.todo-form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.todo-input-row {
+    display: flex;
+    gap: 10px;
+}
+
+.todo-input-row input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #b8c2cd;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 1rem;
+    background-color: #ffffff;
+}
+
+.todo-list {
+    list-style: none;
+    margin: 20px 0 10px;
+    padding: 0;
+}
+
+.todo-list li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    background-color: #ffffff;
+    border: 1px solid #d4dbe2;
+    border-radius: 6px;
+    padding: 10px 14px;
+    margin-bottom: 8px;
+}
+
+.todo-list label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+/* Completed tasks get crossed out and muted */
+.todo-list li.completed span {
+    text-decoration: line-through;
+    color: var(--muted-color);
+}
+
+.todo-remove {
+    border: none;
+    background: none;
+    color: var(--main-color);
+    font-family: inherit;
+    font-size: 0.9rem;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.todo-count {
+    color: var(--muted-color);
+    font-style: italic;
+}
+
+/* ---------- Contact form success message ---------- */
+.form-success {
+    background-color: #EDF5EE;
+    border-left: 3px solid #3E7C4F;
+    padding: 10px 14px;
+    margin-top: 14px;
 }
 
 /* ---------- Responsive adjustments for small screens ---------- */

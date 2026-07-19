@@ -478,6 +478,68 @@ a:focus {
     margin-top: 14px;
 }
 
+/* ---------- Data table page ---------- */
+.table-wrapper {
+    overflow-x: auto;   /* table scrolls sideways on small screens */
+}
+
+.data-table {
+    border-collapse: collapse;
+    width: 100%;
+    background-color: #ffffff;
+}
+
+.data-table caption {
+    caption-side: bottom;
+    text-align: left;
+    color: var(--muted-color);
+    font-style: italic;
+    font-size: 0.9rem;
+    padding-top: 8px;
+}
+
+.data-table th,
+.data-table td {
+    border: 1px solid #d4dbe2;
+    padding: 10px 14px;
+    text-align: left;
+}
+
+.data-table thead th {
+    background-color: var(--main-color);
+    color: #ffffff;
+}
+
+/* Merged category cells down the left side */
+.data-table tbody th[scope="rowgroup"] {
+    background-color: #eef2f6;
+    vertical-align: top;
+}
+
+.data-table tfoot th,
+.data-table tfoot td {
+    background-color: var(--background-color);
+}
+
+/* Stock status colors — both meet 4.5:1 contrast on white */
+.stock-ok {
+    color: #2F6B3D;
+    font-weight: bold;
+}
+
+.stock-low {
+    color: #A0500E;
+    font-weight: bold;
+}
+
+/* Inline code snippets in explanations */
+code {
+    background-color: #eef2f6;
+    padding: 1px 5px;
+    border-radius: 4px;
+    font-size: 0.95em;
+}
+
 /* ---------- Responsive adjustments for small screens ---------- */
 @media (max-width: 700px) {
     .site-header {

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Styled data table — a semantic HTML and CSS project by Andy Santana.">
+    <title>Data Table | Andy Santana</title>
+
+    <!-- Connect this page to the main stylesheet -->
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- ===== HEADER + NAVIGATION (repeats on every page) ===== -->
+    <header class="site-header">
+        <a class="site-brand" href="index.html">
+            <img class="site-logo" src="images/logo.svg" alt="Andy Santana monogram logo" width="44" height="44">
+            <span class="site-name">Andy Santana</span>
+        </a>
+        <nav aria-label="Main navigation">
+            <ul class="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main id="main-content">
+
+        <h1>Styled Data Table Page</h1>
+        <p class="section-note">
+            A project from my <a href="projects.html">Projects</a> page, adapted from my coursework
+            on semantic HTML tables &mdash; and themed after my years in military medical logistics.
+            The data below is sample data.
+        </p>
+
+        <div class="table-wrapper">
+            <table class="data-table">
+                <caption>Clinic supply inventory &mdash; weekly snapshot (sample data)</caption>
+                <thead>
+                    <tr>
+                        <th scope="col" rowspan="2">Category</th>
+                        <th scope="col" rowspan="2">Item</th>
+                        <th scope="colgroup" colspan="2">Stock Levels</th>
+                        <th scope="col" rowspan="2">Status</th>
+                    </tr>
+                    <tr>
+                        <th scope="col">On Hand</th>
+                        <th scope="col">Reorder Point</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="rowgroup" rowspan="3">Pharmaceuticals</th>
+                        <th scope="row">Ibuprofen 200 mg</th>
+                        <td>480</td>
+                        <td>200</td>
+                        <td class="stock-ok">In stock</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Amoxicillin 500 mg</th>
+                        <td>150</td>
+                        <td>160</td>
+                        <td class="stock-low">Reorder</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Saline solution 0.9%</th>
+                        <td>320</td>
+                        <td>150</td>
+                        <td class="stock-ok">In stock</td>
+                    </tr>
+                    <tr>
+                        <th scope="rowgroup" rowspan="2">Medical Equipment</th>
+                        <th scope="row">Digital thermometers</th>
+                        <td>45</td>
+                        <td>20</td>
+                        <td class="stock-ok">In stock</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Blood pressure cuffs</th>
+                        <td>12</td>
+                        <td>15</td>
+                        <td class="stock-low">Reorder</td>
+                    </tr>
+                    <tr>
+                        <th scope="rowgroup" rowspan="3">Consumables</th>
+                        <th scope="row">Nitrile gloves (boxes)</th>
+                        <td>210</td>
+                        <td>120</td>
+                        <td class="stock-ok">In stock</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">N95 respirators (cases)</th>
+                        <td>8</td>
+                        <td>10</td>
+                        <td class="stock-low">Reorder</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Gauze pads (packs)</th>
+                        <td>96</td>
+                        <td>60</td>
+                        <td class="stock-ok">In stock</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <th scope="row" colspan="4">Items flagged for reorder this week</th>
+                        <td class="stock-low">3</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+
+        <section>
+            <h2>What This Demonstrates</h2>
+            <p>
+                The table is built entirely with semantic HTML &mdash; a caption,
+                <code>thead</code>, <code>tbody</code>, and <code>tfoot</code> sections, header
+                cells with <code>scope</code> attributes for screen readers, and merged cells
+                using <code>rowspan</code> (the category column) and <code>colspan</code>
+                (the grouped "Stock Levels" heading and the summary row). The styling is CSS
+                only, using the same color palette as the rest of the site, and the table
+                scrolls sideways on small screens instead of breaking the layout.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- ===== FOOTER (repeats on every page) ===== -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Andy Santana</p>
+        <p class="footer-links">
+            <a href="about.html">About</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </p>
+    </footer>
+
+</body>
+</html>

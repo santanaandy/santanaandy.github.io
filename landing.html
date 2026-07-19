@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Responsive landing page — a mobile-first layout project by Andy Santana.">
+    <title>Landing Page | Andy Santana</title>
+
+    <!-- Connect this page to the main stylesheet -->
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- ===== HEADER + NAVIGATION (repeats on every page) ===== -->
+    <header class="site-header">
+        <a class="site-brand" href="index.html">
+            <img class="site-logo" src="images/logo.svg" alt="Andy Santana monogram logo" width="44" height="44">
+            <span class="site-name">Andy Santana</span>
+        </a>
+        <nav aria-label="Main navigation">
+            <ul class="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main id="main-content">
+
+        <p class="section-note">
+            A project from my <a href="projects.html">Projects</a> page &mdash; a sample product
+            landing page built mobile-first with flexbox, images, and media queries. "TidyTasks"
+            is a demo brand created for this exercise; the app it advertises is my own
+            <a href="todo.html">to-do project</a>.
+        </p>
+
+        <!-- Hero: stacks on phones, sits side-by-side on wider screens -->
+        <section class="landing-hero">
+            <div class="landing-hero-text">
+                <h1>Stay on task. Skip the clutter.</h1>
+                <p>
+                    TidyTasks is a tiny to-do list that lives in your browser &mdash; add tasks,
+                    check them off, and clear the finished ones. No accounts, no setup, no noise.
+                </p>
+                <p class="hero-buttons">
+                    <a class="btn btn-primary" href="todo.html">Try the live demo</a>
+                    <a class="btn btn-secondary" href="projects.html">Back to Projects</a>
+                </p>
+            </div>
+            <img class="landing-hero-img" src="images/project-todo.svg"
+                 alt="Illustration of a checklist with one task checked off" width="320" height="200">
+        </section>
+
+        <!-- Feature cards: single column on phones, one row on wider screens -->
+        <section class="landing-features">
+            <h2>Why it works</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <img src="images/icon-add.svg" alt="" width="44" height="44">
+                    <h3>Add in seconds</h3>
+                    <p>Type a task and press Enter &mdash; no sign-up, no syncing, no waiting.</p>
+                </div>
+                <div class="feature-card">
+                    <img src="images/icon-check.svg" alt="" width="44" height="44">
+                    <h3>Check things off</h3>
+                    <p>One click crosses a task out and updates your progress count.</p>
+                </div>
+                <div class="feature-card">
+                    <img src="images/icon-clear.svg" alt="" width="44" height="44">
+                    <h3>Clear the done pile</h3>
+                    <p>Sweep away everything you've finished with a single button.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call-to-action banner -->
+        <section class="landing-cta">
+            <h2>Ready to get organized?</h2>
+            <p>The demo runs right in your browser &mdash; nothing to install.</p>
+            <p><a class="btn btn-primary" href="todo.html">Open TidyTasks</a></p>
+        </section>
+
+    </main>
+
+    <!-- ===== FOOTER (repeats on every page) ===== -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Andy Santana</p>
+        <p class="footer-links">
+            <a href="about.html">About</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </p>
+    </footer>
+
+</body>
+</html>
